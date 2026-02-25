@@ -1,0 +1,224 @@
+# Doxyfile 1.9.1
+# PyOffice API Documentation Configuration
+
+#---------------------------------------------------------------------------
+# Project related configuration options
+#---------------------------------------------------------------------------
+
+# 项目名称
+PROJECT_NAME           = "PyOffice"
+
+# 项目简介
+PROJECT_BRIEF          = "Cross-platform Office Document Processing Library - C API"
+
+# 项目版本
+PROJECT_NUMBER         = "1.0.0"
+
+# 输出目录
+OUTPUT_DIRECTORY       = docs/api
+
+# 创建子目录
+CREATE_SUBDIRS         = NO
+
+# 输出语言
+OUTPUT_LANGUAGE        = Chinese
+
+#---------------------------------------------------------------------------
+# Build related configuration options
+#---------------------------------------------------------------------------
+
+# 提取所有信息（包括未文档化的成员）
+EXTRACT_ALL            = YES
+
+# 提取私有成员
+EXTRACT_PRIVATE        = YES
+
+# 提取静态成员
+EXTRACT_STATIC         = YES
+
+# 提取局部类
+EXTRACT_LOCAL_CLASSES  = YES
+
+# 显示命名空间
+EXTRACT_ANON_NSPACES   = NO
+
+# 显示源代码
+SOURCE_BROWSER         = YES
+
+# 内联源代码
+INLINE_SOURCES         = NO
+
+# 生成树视图
+GENERATE_TREEVIEW      = YES
+
+# 树视图宽度
+TREEVIEW_WIDTH         = 250
+
+#---------------------------------------------------------------------------
+# Configuration options related to the input files
+#---------------------------------------------------------------------------
+
+# 输入目录
+INPUT                  = common/include \
+                         excel_parser/include \
+                         word_parser/include \
+                         ppt_parser/include \
+                         format_converter/include \
+                         render_engine/include \
+                         python_binding/include \
+                         docs/api/mainpage.dox
+
+# 输入文件编码
+INPUT_ENCODING         = UTF-8
+
+# 递归搜索
+RECURSIVE              = YES
+
+# 文件模式
+FILE_PATTERNS          = *.h *.c *.dox *.md
+
+# 排除模式
+EXCLUDE_PATTERNS       = */test/* */build/* */.git/*
+
+#---------------------------------------------------------------------------
+# Configuration options related to the HTML output
+#---------------------------------------------------------------------------
+
+# 生成HTML文档
+GENERATE_HTML          = YES
+
+# HTML输出目录
+HTML_OUTPUT            = html
+
+# HTML文件扩展名
+HTML_FILE_EXTENSION    = .html
+
+# HTML动态章节
+HTML_DYNAMIC_SECTIONS  = YES
+
+# 全局树视图
+GENERATE_TREEVIEW      = YES
+
+# 搜索引擎
+SEARCHENGINE           = YES
+
+#---------------------------------------------------------------------------
+# Configuration options related to the LaTeX output
+#---------------------------------------------------------------------------
+
+# 生成LaTeX文档（用于PDF）
+GENERATE_LATEX         = YES
+
+# LaTeX输出目录
+LATEX_OUTPUT           = latex
+
+# 生成PDF
+PDF_HYPERLINKS         = YES
+
+# 使用PDFLatex
+USE_PDFLATEX           = YES
+
+# LaTeX额外包
+LATEX_EXTRA_PACKAGES   = CJKutf8
+
+#---------------------------------------------------------------------------
+# Configuration options related to the preprocessor
+#---------------------------------------------------------------------------
+
+# 启用预处理
+ENABLE_PREPROCESSING   = YES
+
+# 宏展开
+MACRO_EXPANSION        = YES
+
+# 搜索包含文件
+SEARCH_INCLUDES        = YES
+
+# 包含路径
+INCLUDE_PATH           = common/include \
+                         excel_parser/include \
+                         word_parser/include \
+                         ppt_parser/include \
+                         format_converter/include \
+                         render_engine/include \
+                         python_binding/include
+
+# 预定义宏
+PREDEFINED             = _WIN32 \
+                         EXCEL_PARSER_EXPORTS \
+                         EXCEL_API= \
+                         PYOFFICE_API= \
+                         __declspec(x)= \
+                         __attribute__(x)=
+
+#---------------------------------------------------------------------------
+# Configuration options related to the dot tool
+#---------------------------------------------------------------------------
+
+# 类图
+CLASS_DIAGRAMS         = YES
+
+# 使用点工具
+HAVE_DOT               = YES
+
+# 类图
+CLASS_GRAPH            = YES
+
+# 协作图
+COLLABORATION_GRAPH    = YES
+
+# 包含图
+INCLUDE_GRAPH          = YES
+
+# 被包含图
+INCLUDED_BY_GRAPH      = YES
+
+# 调用图
+CALL_GRAPH             = YES
+
+# 被调用图
+CALLER_GRAPH           = YES
+
+# 图像格式
+DOT_IMAGE_FORMAT       = png
+
+# 交互式SVG
+INTERACTIVE_SVG        = YES
+
+#---------------------------------------------------------------------------
+# Configuration options related to the warning and progress messages
+#---------------------------------------------------------------------------
+
+# 警告
+WARNINGS               = YES
+
+# 警告未文档化
+WARN_IF_UNDOCUMENTED   = YES
+
+# 警告文档错误
+WARN_IF_DOC_ERROR      = YES
+
+# 警告日志文件
+WARN_LOGFILE           = docs/api/doxygen_warnings.log
+
+#---------------------------------------------------------------------------
+# Miscellaneous options
+#---------------------------------------------------------------------------
+
+# 优化C输出
+OPTIMIZE_OUTPUT_FOR_C  = YES
+
+# 完全路径名
+FULL_PATH_NAMES        = YES
+
+# 剥离路径
+STRIP_FROM_PATH        = common/include/ \
+                         excel_parser/include/ \
+                         word_parser/include/ \
+                         ppt_parser/include/ \
+                         format_converter/include/ \
+                         render_engine/include/ \
+                         python_binding/include/
+
+# 按字母顺序
+ALPHABETICAL_INDEX     = YES
